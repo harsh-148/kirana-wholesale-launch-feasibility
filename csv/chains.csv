@@ -1,0 +1,10 @@
+chain_id,chain_name,created_at,updated_at
+CH01,Rain to cash shortfall,2026-12-13 20:30:00,2026-12-13 20:30:00
+CH02,Winter pollution rules to lost sales,2026-12-13 20:30:00,2026-12-13 20:30:00
+CH03,Heatwave to spoilage and stockouts,2026-12-13 20:30:00,2026-12-13 20:30:00
+CH04,Fuel and staple prices to late payments,2026-12-13 20:30:00,2026-12-13 20:30:00
+CH05,Large kirana default to cash squeeze,2026-12-13 20:30:00,2026-12-13 20:30:00
+CH06,Driver absence to cancellations,2026-12-13 20:30:00,2026-12-13 20:30:00
+CH07,Breakdown to lost orders,2026-12-13 20:30:00,2026-12-13 20:30:00
+CH08,Traffic and fuel to late deliveries,2026-12-13 20:30:00,2026-12-13 20:30:00
+CH09,Worst case: sales drop with credit stress,2026-12-13 20:30:00,2026-12-13 20:30:00

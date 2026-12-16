@@ -1,0 +1,221 @@
+product_id,name,category,brand,pack_size,is_fresh,packaging_type,shelf_life_days,storage_type,keep_away_rule,damage_risk,mrp,price,current_supplier_price,market_rate,gst_rate,stock_decision,created_at,updated_at
+P001,Whole Wheat Atta,Atta and Flour,Aashirvaad,5 kg,0,packed,150,dry,away from moisture and pests,low,295.0,270.58,282.2,279.31,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P002,Whole Wheat Atta,Atta and Flour,Aashirvaad,10 kg,0,packed,150,dry,away from moisture and pests,low,565.0,498.98,512.47,516.18,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P003,Chakki Fresh Atta,Atta and Flour,Pillsbury,5 kg,0,packed,150,dry,away from moisture and pests,low,270.0,239.34,250.19,254.63,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P004,Whole Wheat Atta,Atta and Flour,Annapurna,5 kg,0,packed,150,dry,away from moisture and pests,low,255.0,232.68,245.94,251.82,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P005,Multigrain Atta,Atta and Flour,Aashirvaad,1 kg,0,packed,150,dry,away from moisture and pests,low,78.0,71.36,74.85,76.29,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P006,Maida,Atta and Flour,Rajdhani,1 kg,0,packed,150,dry,away from moisture and pests,low,52.0,46.76,49.94,49.34,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P007,Besan,Atta and Flour,Rajdhani,500 g,0,packed,150,dry,away from moisture and pests,low,68.0,60.26,62.82,62.9,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P008,Besan,Atta and Flour,Tata Sampann,500 g,0,packed,150,dry,away from moisture and pests,low,74.0,66.85,68.76,68.43,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P009,Sooji (Rava),Atta and Flour,Rajdhani,500 g,0,packed,150,dry,away from moisture and pests,low,40.0,36.25,37.59,37.77,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P010,Chakki Atta Sack,Atta and Flour,Balaji Chakki,10 kg,0,loose,150,dry,away from moisture and pests,low,430.0,382.18,398.88,400.23,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P011,Basmati Rice,Rice and Grains,India Gate,5 kg,0,packed,365,dry,away from moisture and pests,low,650.0,589.53,617.06,608.42,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P012,Basmati Rice Classic,Rice and Grains,Daawat,1 kg,0,packed,365,dry,away from moisture and pests,low,165.0,146.54,155.46,158.69,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P013,Basmati Rice Rozana,Rice and Grains,Daawat,5 kg,0,packed,365,dry,away from moisture and pests,low,480.0,425.32,440.38,452.57,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P014,Sona Masoori Rice,Rice and Grains,Fortune,5 kg,0,packed,365,dry,away from moisture and pests,low,395.0,349.52,368.41,368.56,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P015,Regular Rice Sack,Rice and Grains,Kisan Gold,25 kg,0,loose,365,dry,away from moisture and pests,low,1450.0,1288.57,1370.04,1388.56,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P016,Poha Thick,Rice and Grains,Tata Sampann,500 g,0,packed,365,dry,away from moisture and pests,low,48.0,42.31,44.04,43.5,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P017,Daliya,Rice and Grains,Rajdhani,500 g,0,packed,365,dry,away from moisture and pests,low,42.0,37.7,39.61,39.88,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P018,Sabudana,Rice and Grains,Rajdhani,500 g,0,packed,365,dry,away from moisture and pests,low,60.0,54.94,58.08,58.53,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P019,Murmura (Puffed Rice),Rice and Grains,Kisan Gold,500 g,0,packed,365,dry,away from moisture and pests,low,45.0,40.38,41.78,41.56,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P020,Brown Rice,Rice and Grains,24 Mantra,1 kg,0,packed,365,dry,away from moisture and pests,low,140.0,127.3,133.67,131.67,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P021,Toor Dal,Pulses,Tata Sampann,1 kg,0,packed,365,dry,away from moisture and pests,low,205.0,185.9,198.54,196.27,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P022,Moong Dal Washed,Pulses,Tata Sampann,1 kg,0,packed,365,dry,away from moisture and pests,low,165.0,146.15,154.8,157.3,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P023,Chana Dal,Pulses,Rajdhani,1 kg,0,packed,365,dry,away from moisture and pests,low,120.0,109.29,115.12,115.73,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P024,Masoor Dal,Pulses,Rajdhani,1 kg,0,packed,365,dry,away from moisture and pests,low,112.0,101.49,107.85,107.26,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P025,Urad Dal Washed,Pulses,Tata Sampann,1 kg,0,packed,365,dry,away from moisture and pests,low,190.0,171.81,178.12,175.12,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P026,Rajma Chitra,Pulses,Rajdhani,1 kg,0,packed,365,dry,away from moisture and pests,low,170.0,152.9,162.9,165.97,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P027,Kabuli Chana,Pulses,Rajdhani,1 kg,0,packed,365,dry,away from moisture and pests,low,165.0,148.38,152.19,149.88,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P028,Black Chana,Pulses,Rajdhani,1 kg,0,packed,365,dry,away from moisture and pests,low,120.0,110.26,113.63,115.25,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P029,Moong Whole,Pulses,Rajdhani,1 kg,0,packed,365,dry,away from moisture and pests,low,142.0,126.55,135.04,134.7,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P030,Soya Chunks,Pulses,Nutrela,200 g,0,packed,365,dry,away from moisture and pests,low,55.0,48.46,51.0,51.65,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P031,Sugar,"Sugar, Salt and Jaggery",Kisan Gold,5 kg,0,packed,730,dry,away from moisture,low,240.0,219.69,234.32,233.34,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P032,Sugar,"Sugar, Salt and Jaggery",Madhur,1 kg,0,packed,730,dry,away from moisture,low,56.0,52.16,54.55,56.0,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P033,Iodised Salt,"Sugar, Salt and Jaggery",Tata Salt,1 kg,0,packed,730,dry,away from moisture,low,30.0,27.15,28.67,29.33,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P034,Iodised Salt,"Sugar, Salt and Jaggery",Annapurna,1 kg,0,packed,730,dry,away from moisture,low,26.0,23.73,25.31,25.3,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P035,Rock Salt (Sendha Namak),"Sugar, Salt and Jaggery",Rajdhani,1 kg,0,packed,730,dry,away from moisture,low,64.0,57.74,60.11,61.12,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P036,Jaggery Powder,"Sugar, Salt and Jaggery",Madhur,500 g,0,packed,730,dry,away from moisture,low,95.0,87.64,89.92,91.25,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P037,Brown Sugar,"Sugar, Salt and Jaggery",Madhur,500 g,0,packed,730,dry,away from moisture,low,68.0,63.13,67.43,68.0,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P038,Refined Soyabean Oil Pouch,Edible Oil,Fortune,1 L,0,packed,270,dry,away from sunlight and heat,medium,152.0,145.18,152.0,151.38,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P039,Sunlite Refined Sunflower Oil Pouch,Edible Oil,Fortune,1 L,0,packed,270,dry,away from sunlight and heat,medium,168.0,155.21,162.88,162.41,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P040,Kachi Ghani Mustard Oil Bottle,Edible Oil,Fortune,1 L,0,packed,270,dry,away from sunlight and heat,medium,182.0,170.64,180.45,177.86,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P041,Kachi Ghani Mustard Oil Bottle,Edible Oil,Patanjali,1 L,0,packed,270,dry,away from sunlight and heat,medium,178.0,166.47,171.52,169.17,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P042,Refined Sunflower Oil,Edible Oil,Saffola Gold,1 L,0,packed,270,dry,away from sunlight and heat,medium,215.0,203.36,214.37,215.0,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P043,Refined Soyabean Oil,Edible Oil,Dhara,1 L,0,packed,270,dry,away from sunlight and heat,medium,150.0,143.83,150.0,149.67,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P044,Refined Oil Jar,Edible Oil,Fortune,5 L,0,packed,270,dry,away from sunlight and heat,medium,790.0,746.26,772.95,773.76,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P045,Mustard Oil Jar,Edible Oil,Fortune,5 L,0,packed,270,dry,away from sunlight and heat,medium,880.0,837.07,862.71,868.88,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P046,Groundnut Oil,Edible Oil,Fortune,1 L,0,packed,270,dry,away from sunlight and heat,medium,225.0,210.05,224.14,225.0,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P047,Olive Oil,Edible Oil,Figaro,250 ml,0,packed,270,dry,away from sunlight and heat,medium,310.0,292.68,303.36,299.53,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P048,Coconut Oil,Edible Oil,Parachute,500 ml,0,packed,270,dry,away from sunlight and heat,medium,235.0,225.38,233.82,234.74,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P049,Vanaspati,Edible Oil,Dalda,1 kg,0,packed,270,dry,away from sunlight and heat,medium,175.0,166.15,172.66,175.0,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P050,Cow Ghee,Ghee and Butter,Amul,500 ml,0,packed,270,dry,away from heat,medium,340.0,311.53,331.09,333.62,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P051,Cow Ghee,Ghee and Butter,Amul,1 L,0,packed,270,dry,away from heat,medium,660.0,603.23,644.41,648.08,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P052,Cow Ghee,Ghee and Butter,Mother Dairy,500 ml,0,packed,270,dry,away from heat,medium,335.0,311.35,328.0,333.81,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P053,Pure Ghee,Ghee and Butter,Patanjali,1 L,0,packed,270,dry,away from heat,medium,620.0,574.93,606.32,594.54,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P054,Butter Pasteurised,Ghee and Butter,Amul,500 g,0,packed,180,cold,away from heat,medium,285.0,256.75,268.61,276.27,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P055,Butter Pasteurised,Ghee and Butter,Amul,100 g,0,packed,180,cold,away from heat,medium,58.0,52.94,56.32,57.8,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P056,Turmeric Powder,Spices and Masala,Catch,200 g,0,packed,365,dry,away from moisture and strong smells,low,82.0,62.27,64.95,66.82,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P057,Haldi Powder,Spices and Masala,Everest,100 g,0,packed,365,dry,away from moisture and strong smells,low,42.0,31.71,32.83,33.53,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P058,Red Chilli Powder,Spices and Masala,Everest,100 g,0,packed,365,dry,away from moisture and strong smells,low,66.0,53.83,55.66,55.55,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P059,Coriander Powder,Spices and Masala,Everest,100 g,0,packed,365,dry,away from moisture and strong smells,low,38.0,29.88,31.36,31.48,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P060,Garam Masala,Spices and Masala,Everest,50 g,0,packed,365,dry,away from moisture and strong smells,low,58.0,44.73,47.02,46.52,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P061,Kitchen King Masala,Spices and Masala,MDH,100 g,0,packed,365,dry,away from moisture and strong smells,low,82.0,64.55,66.61,68.25,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P062,Chana Masala,Spices and Masala,MDH,100 g,0,packed,365,dry,away from moisture and strong smells,low,72.0,54.36,57.71,58.97,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P063,Pav Bhaji Masala,Spices and Masala,Everest,100 g,0,packed,365,dry,away from moisture and strong smells,low,75.0,58.48,62.04,62.78,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P064,Cumin Seeds (Jeera),Spices and Masala,Tata Sampann,100 g,0,packed,365,dry,away from moisture and strong smells,low,68.0,57.23,59.62,60.61,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P065,Black Pepper,Spices and Masala,Catch,50 g,0,packed,365,dry,away from moisture and strong smells,low,92.0,76.93,81.41,83.85,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P066,Mustard Seeds (Rai),Spices and Masala,Tata Sampann,100 g,0,packed,365,dry,away from moisture and strong smells,low,28.0,23.75,24.58,25.13,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P067,Hing (Asafoetida),Spices and Masala,LG,50 g,0,packed,365,dry,away from moisture and strong smells,low,122.0,96.59,101.49,104.31,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P068,Biryani Masala,Spices and Masala,Everest,50 g,0,packed,365,dry,away from moisture and strong smells,low,62.0,50.34,53.78,54.09,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P069,Red Chilli Whole,Spices and Masala,Tata Sampann,100 g,0,packed,365,dry,away from moisture and strong smells,low,55.0,43.21,44.6,44.84,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P070,Tata Tea Gold,"Tea, Coffee and Health Drinks",Tata Tea,500 g,0,packed,450,dry,away from moisture and strong smells,low,290.0,259.51,274.55,273.64,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P071,Red Label Tea,"Tea, Coffee and Health Drinks",Brooke Bond,500 g,0,packed,450,dry,away from moisture and strong smells,low,262.0,231.69,237.92,240.21,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P072,Tata Tea Premium,"Tea, Coffee and Health Drinks",Tata Tea,250 g,0,packed,450,dry,away from moisture and strong smells,low,138.0,117.68,121.48,120.83,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P073,Taj Mahal Tea,"Tea, Coffee and Health Drinks",Brooke Bond,250 g,0,packed,450,dry,away from moisture and strong smells,low,188.0,163.1,169.8,174.66,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P074,Premium Leaf Tea,"Tea, Coffee and Health Drinks",Wagh Bakri,250 g,0,packed,450,dry,away from moisture and strong smells,low,142.0,126.19,133.59,130.98,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P075,Tata Tea Agni,"Tea, Coffee and Health Drinks",Tata Tea,100 g,0,packed,450,dry,away from moisture and strong smells,low,38.0,32.82,34.35,34.39,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P076,Green Tea Bags,"Tea, Coffee and Health Drinks",Lipton,25 bags,0,packed,450,dry,away from moisture and strong smells,low,165.0,140.46,149.67,154.0,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P077,Instant Coffee Classic,"Tea, Coffee and Health Drinks",Nescafe,50 g,0,packed,450,humidity_controlled,away from moisture and strong smells,low,172.0,144.51,149.23,150.1,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P078,Instant Coffee,"Tea, Coffee and Health Drinks",Bru,100 g,0,packed,450,humidity_controlled,away from moisture and strong smells,low,318.0,282.77,296.7,293.2,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P079,Health Drink Chocolate,"Tea, Coffee and Health Drinks",Bournvita,500 g,0,packed,450,dry,away from moisture and strong smells,low,292.0,247.26,259.17,265.42,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P080,Health Drink Classic,"Tea, Coffee and Health Drinks",Horlicks,500 g,0,packed,450,dry,away from moisture and strong smells,low,286.0,246.36,252.54,252.22,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P081,Parle-G Glucose,Biscuits and Cookies,Parle,55 g,0,packed,180,dry,away from moisture and heavy loads,medium,5.0,4.39,4.54,4.48,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P082,Parle-G Glucose,Biscuits and Cookies,Parle,100 g,0,packed,180,dry,away from moisture and heavy loads,medium,10.0,8.63,8.89,9.15,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P083,Parle-G Gold,Biscuits and Cookies,Parle,250 g,0,packed,180,dry,away from moisture and heavy loads,medium,40.0,34.84,37.08,37.69,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P084,Good Day Cashew,Biscuits and Cookies,Britannia,75 g,0,packed,180,dry,away from moisture and heavy loads,medium,20.0,17.54,18.47,18.7,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P085,Good Day Butter,Biscuits and Cookies,Britannia,200 g,0,packed,180,dry,away from moisture and heavy loads,medium,40.0,35.17,37.49,36.97,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P086,Marie Gold,Biscuits and Cookies,Britannia,250 g,0,packed,180,dry,away from moisture and heavy loads,medium,40.0,34.75,36.91,37.43,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P087,Hide and Seek Choco Chip,Biscuits and Cookies,Parle,100 g,0,packed,180,dry,away from moisture and heavy loads,medium,40.0,34.91,36.7,36.12,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P088,Monaco Salted,Biscuits and Cookies,Parle,150 g,0,packed,180,dry,away from moisture and heavy loads,medium,30.0,25.6,26.34,26.46,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P089,Krackjack,Biscuits and Cookies,Parle,100 g,0,packed,180,dry,away from moisture and heavy loads,medium,20.0,17.63,18.67,18.51,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P090,Oreo Vanilla,Biscuits and Cookies,Cadbury,120 g,0,packed,180,dry,away from moisture and heavy loads,medium,40.0,35.22,36.9,36.77,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P091,Bourbon Chocolate,Biscuits and Cookies,Britannia,110 g,0,packed,180,dry,away from moisture and heavy loads,medium,35.0,29.6,31.3,32.02,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P092,Little Hearts,Biscuits and Cookies,Britannia,40 g,0,packed,180,dry,away from moisture and heavy loads,medium,10.0,8.76,9.05,9.23,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P093,Digestive Biscuits,Biscuits and Cookies,McVitie's,250 g,0,packed,180,dry,away from moisture and heavy loads,medium,70.0,62.08,65.56,65.39,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P094,Toastea Rusk,Biscuits and Cookies,Britannia,200 g,0,packed,180,dry,away from moisture and heavy loads,medium,55.0,46.9,48.94,49.93,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P095,Nice Time Coconut,Biscuits and Cookies,Britannia,150 g,0,packed,180,dry,away from moisture and heavy loads,medium,30.0,26.31,27.15,27.62,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P096,Aloo Bhujia,Namkeen and Snacks,Haldiram's,400 g,0,packed,120,dry,away from moisture and heavy loads,high,118.0,95.28,98.21,97.56,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P097,Aloo Bhujia,Namkeen and Snacks,Haldiram's,150 g,0,packed,120,dry,away from moisture and heavy loads,high,45.0,35.69,37.1,37.92,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P098,Moong Dal Namkeen,Namkeen and Snacks,Haldiram's,150 g,0,packed,120,dry,away from moisture and heavy loads,high,45.0,37.1,38.27,38.7,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P099,Bikaneri Bhujia,Namkeen and Snacks,Bikaji,200 g,0,packed,120,dry,away from moisture and heavy loads,high,60.0,50.48,53.95,54.39,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P100,Classic Salted Chips,Namkeen and Snacks,Lay's,52 g,0,packed,120,dry,away from moisture and heavy loads,high,20.0,17.0,17.65,17.7,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P101,Magic Masala Chips,Namkeen and Snacks,Lay's,52 g,0,packed,120,dry,away from moisture and heavy loads,high,20.0,16.56,16.99,17.26,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P102,Masala Munch,Namkeen and Snacks,Kurkure,90 g,0,packed,120,dry,away from moisture and heavy loads,high,20.0,16.12,16.77,17.0,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P103,Mad Angles Achaari Masti,Namkeen and Snacks,Bingo,66 g,0,packed,120,dry,away from moisture and heavy loads,high,20.0,15.72,16.76,17.13,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P104,Simply Salted Chips,Namkeen and Snacks,Balaji Wafers,50 g,0,packed,120,dry,away from moisture and heavy loads,high,20.0,15.68,16.54,16.66,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P105,Moong Papad,Namkeen and Snacks,Lijjat,200 g,0,packed,120,humidity_controlled,away from moisture and heavy loads,high,80.0,67.46,70.22,69.98,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P106,Namkeen Mixture,Namkeen and Snacks,Haldiram's,200 g,0,packed,120,dry,away from moisture and heavy loads,high,60.0,47.17,49.89,48.92,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P107,Khatta Meetha,Namkeen and Snacks,Haldiram's,150 g,0,packed,120,dry,away from moisture and heavy loads,high,45.0,36.69,38.02,37.89,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P108,Roasted Chana Namkeen,Namkeen and Snacks,Shree Balaji Namkeen,250 g,0,packed,120,dry,away from moisture and heavy loads,high,60.0,48.51,50.63,51.59,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P109,Sev Bhujia Loose Pack,Namkeen and Snacks,Shree Balaji Namkeen,500 g,0,loose,120,dry,away from moisture and heavy loads,high,120.0,98.63,105.04,104.72,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P110,Salted Peanuts,Namkeen and Snacks,Haldiram's,200 g,0,packed,120,dry,away from moisture and heavy loads,high,50.0,42.85,44.35,43.73,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P111,Masala Noodles,Noodles and Pasta,Maggi,70 g,0,packed,300,dry,away from moisture,medium,15.0,12.73,13.2,12.95,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P112,Masala Noodles Family Pack,Noodles and Pasta,Maggi,280 g,0,packed,300,dry,away from moisture,medium,62.0,55.02,57.53,57.18,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P113,Atta Noodles,Noodles and Pasta,Maggi,290 g,0,packed,300,dry,away from moisture,medium,78.0,67.25,69.17,70.18,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P114,Magic Masala Noodles,Noodles and Pasta,Yippee,60 g,0,packed,300,dry,away from moisture,medium,14.0,12.15,12.46,12.27,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P115,Hakka Noodles,Noodles and Pasta,Ching's Secret,150 g,0,packed,300,dry,away from moisture,medium,45.0,39.61,40.99,41.12,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P116,Macaroni,Noodles and Pasta,Weikfield,400 g,0,packed,300,dry,away from moisture,medium,85.0,73.41,75.81,75.47,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P117,Cuppa Mania Noodles,Noodles and Pasta,Maggi,70 g,0,packed,300,dry,away from moisture,medium,50.0,43.3,45.77,46.41,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P118,Roasted Vermicelli,Noodles and Pasta,Bambino,400 g,0,packed,300,dry,away from moisture,medium,55.0,47.65,49.07,48.75,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P119,Cola Bottle,Soft Drinks and Juices,Coca-Cola,750 ml,0,packed,240,dry,away from sunlight and heat,medium,40.0,35.79,36.98,37.6,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P120,Cola Bottle,Soft Drinks and Juices,Coca-Cola,2.25 L,0,packed,240,dry,away from sunlight and heat,medium,100.0,86.07,92.05,94.4,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P121,Thums Up Bottle,Soft Drinks and Juices,Thums Up,750 ml,0,packed,240,dry,away from sunlight and heat,medium,40.0,35.22,36.64,36.54,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P122,Sprite Bottle,Soft Drinks and Juices,Sprite,750 ml,0,packed,240,dry,away from sunlight and heat,medium,40.0,35.34,36.63,37.52,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P123,Pepsi Bottle,Soft Drinks and Juices,Pepsi,750 ml,0,packed,240,dry,away from sunlight and heat,medium,40.0,34.79,35.72,35.88,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P124,Maaza Mango Drink,Soft Drinks and Juices,Maaza,600 ml,0,packed,240,dry,away from sunlight and heat,medium,40.0,36.75,39.01,38.72,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P125,Fruit Power Mixed Juice,Soft Drinks and Juices,Real,1 L,0,packed,240,dry,away from sunlight and heat,medium,120.0,104.96,108.52,107.83,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P126,Orange Juice,Soft Drinks and Juices,Tropicana,1 L,0,packed,240,dry,away from sunlight and heat,medium,125.0,108.68,113.35,112.32,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P127,Aam Panna Drink,Soft Drinks and Juices,Paper Boat,250 ml,0,packed,240,dry,away from sunlight and heat,medium,30.0,27.5,28.7,28.22,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P128,Energy Drink,Soft Drinks and Juices,Red Bull,250 ml,0,packed,240,dry,away from sunlight and heat,medium,125.0,109.58,115.58,117.21,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P129,Energy Drink,Soft Drinks and Juices,Sting,250 ml,0,packed,240,dry,away from sunlight and heat,medium,20.0,17.48,18.15,18.22,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P130,Packaged Drinking Water,Soft Drinks and Juices,Bisleri,1 L,0,packed,240,dry,away from sunlight and heat,medium,20.0,18.29,19.17,19.29,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P131,Rose Sharbat,Soft Drinks and Juices,Rooh Afza,750 ml,0,packed,240,dry,away from sunlight and heat,medium,165.0,148.58,154.42,153.95,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P132,Glucose Energy Powder,Soft Drinks and Juices,Glucon-D,450 g,0,packed,240,dry,away from sunlight and heat,medium,148.0,134.55,143.9,147.23,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P133,Dairy Milk Chocolate,Sweets and Confectionery,Cadbury,13 g,0,packed,270,cool_dry,away from heat and sunlight,medium,10.0,8.63,8.95,9.19,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P134,Dairy Milk Chocolate,Sweets and Confectionery,Cadbury,50 g,0,packed,270,cool_dry,away from heat and sunlight,medium,45.0,35.68,37.41,37.38,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P135,Dairy Milk Silk,Sweets and Confectionery,Cadbury,60 g,0,packed,270,cool_dry,away from heat and sunlight,medium,80.0,69.55,73.2,72.52,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P136,5 Star Chocolate,Sweets and Confectionery,Cadbury,22 g,0,packed,270,cool_dry,away from heat and sunlight,medium,10.0,8.34,8.63,8.68,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P137,KitKat 4 Finger,Sweets and Confectionery,Nestle,37 g,0,packed,270,cool_dry,away from heat and sunlight,medium,20.0,16.55,17.35,17.69,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P138,Munch Wafer,Sweets and Confectionery,Nestle,23 g,0,packed,270,cool_dry,away from heat and sunlight,medium,10.0,8.53,9.08,9.12,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P139,Mixed Fruit Jam,Sweets and Confectionery,Kissan,500 g,0,packed,270,cool_dry,away from heat and sunlight,medium,165.0,135.98,144.52,143.98,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P140,Honey,Sweets and Confectionery,Dabur,500 g,0,packed,270,cool_dry,away from heat and sunlight,medium,215.0,167.76,174.91,176.79,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P141,Gulab Jamun Tin,Sweets and Confectionery,Haldiram's,1 kg,0,packed,270,dry,away from heat and sunlight,medium,245.0,202.39,208.83,210.41,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P142,Rasgulla Tin,Sweets and Confectionery,Haldiram's,1 kg,0,packed,270,dry,away from heat and sunlight,medium,245.0,191.6,202.67,199.95,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P143,Soan Papdi,Sweets and Confectionery,Haldiram's,250 g,0,packed,270,cool_dry,away from heat and sunlight,medium,110.0,87.83,92.62,91.05,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P144,Kaju Katli Box,Sweets and Confectionery,Haldiram's,250 g,0,packed,270,cool_dry,away from heat and sunlight,medium,330.0,268.4,275.53,280.9,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P145,Toned Milk Pouch,Dairy,Mother Dairy,500 ml,0,packed,2,cold,keep chilled; away from other strong smells,medium,29.0,26.2,27.07,26.89,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P146,Full Cream Milk Pouch,Dairy,Amul Gold,500 ml,0,packed,2,cold,keep chilled; away from other strong smells,medium,36.0,33.39,34.76,34.86,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P147,UHT Milk Tetra,Dairy,Amul,1 L,0,packed,120,cool_dry,keep chilled; away from other strong smells,medium,80.0,75.9,77.98,77.14,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P148,Dahi Cup,Dairy,Amul Masti,400 g,0,packed,10,cold,keep chilled; away from other strong smells,medium,40.0,38.03,40.0,40.0,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P149,Curd Pouch,Dairy,Mother Dairy,1 kg,0,packed,8,cold,keep chilled; away from other strong smells,medium,88.0,81.6,83.75,83.0,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P150,Paneer,Dairy,Amul,200 g,0,packed,15,cold,keep chilled; away from other strong smells,medium,95.0,89.12,93.52,93.83,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P151,Processed Cheese Slices,Dairy,Amul,200 g,0,packed,180,cold,keep chilled; away from other strong smells,medium,150.0,137.28,141.67,141.14,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P152,Buttermilk,Dairy,Amul Masti,200 ml,0,packed,20,cold,keep chilled; away from other strong smells,medium,15.0,13.76,14.13,13.85,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P153,Lassi Cup,Dairy,Amul,200 ml,0,packed,20,cold,keep chilled; away from other strong smells,medium,25.0,23.86,25.0,25.0,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P154,Dairy Whitener Milk Powder,Dairy,Amulya,500 g,0,packed,240,humidity_controlled,keep chilled; away from other strong smells,medium,290.0,264.25,273.92,278.81,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P155,Eggs Tray,Eggs,Local Farm Pack,30 pcs,0,open,21,cool_dry,away from heat; keep upright,high,210.0,191.82,198.27,202.4,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P156,Eggs Dozen,Eggs,Local Farm Pack,12 pcs,0,open,21,cool_dry,away from heat; keep upright,high,90.0,81.28,84.9,86.74,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P157,Brown Eggs,Eggs,Eggoz,6 pcs,0,packed,21,cool_dry,away from heat; keep upright,high,72.0,65.75,68.06,69.99,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P158,White Bread,Bread and Bakery,Britannia,400 g,0,packed,5,cool_dry,away from heat and moisture,high,45.0,40.02,41.31,42.53,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P159,Brown Bread,Bread and Bakery,Britannia,400 g,0,packed,5,cool_dry,away from heat and moisture,high,52.0,45.7,47.71,48.8,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P160,White Bread,Bread and Bakery,Harvest Gold,400 g,0,packed,5,cool_dry,away from heat and moisture,high,45.0,38.91,41.58,42.06,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P161,Fruit Cake Slice,Bread and Bakery,Britannia Winkin' Cow,55 g,0,packed,21,cool_dry,away from heat and moisture,high,20.0,17.56,18.75,18.94,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P162,Pav,Bread and Bakery,Shree Bakers,6 pcs,0,open,2,cool_dry,away from heat and moisture,high,20.0,17.91,19.08,19.4,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P163,Fresh Roti Pack,Bread and Bakery,Roti Wala,6 pcs,0,packed,3,cool_dry,away from heat and moisture,high,36.0,32.19,33.11,33.63,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P164,Green Peas Frozen,Frozen Food,Safal,500 g,0,packed,180,cold,keep frozen; avoid thaw cycles,medium,95.0,78.87,81.4,80.47,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P165,French Fries,Frozen Food,McCain,420 g,0,packed,180,cold,keep frozen; avoid thaw cycles,medium,160.0,132.59,137.03,140.78,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P166,Aloo Tikki,Frozen Food,McCain,420 g,0,packed,180,cold,keep frozen; avoid thaw cycles,medium,175.0,140.24,143.94,148.05,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P167,Veg Nuggets,Frozen Food,McCain,400 g,0,packed,180,cold,keep frozen; avoid thaw cycles,medium,210.0,173.91,185.41,189.02,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P168,Malabar Paratha,Frozen Food,Kawan,5 pcs,0,packed,180,cold,keep frozen; avoid thaw cycles,medium,100.0,85.7,89.25,87.51,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P169,Ice Cream Cup Vanilla,Frozen Food,Amul,100 ml,0,packed,270,cold,keep frozen; avoid thaw cycles,medium,25.0,20.96,22.32,22.81,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P170,Ice Cream Family Pack,Frozen Food,Kwality Wall's,700 ml,0,packed,270,cold,keep frozen; avoid thaw cycles,medium,240.0,201.83,208.13,212.22,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P171,Kulfi Stick,Frozen Food,Amul,60 ml,0,packed,270,cold,keep frozen; avoid thaw cycles,medium,25.0,20.88,22.31,22.37,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P172,Potato,Fresh Produce,Loose,1 kg,1,loose,30,cool_dry,away from sunlight; keep ventilated,high,30.0,21.26,22.36,22.95,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P173,Onion,Fresh Produce,Loose,1 kg,1,loose,45,cool_dry,away from sunlight; keep ventilated,high,36.0,25.18,26.18,25.99,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P174,Tomato,Fresh Produce,Loose,1 kg,1,loose,7,cool_dry,away from sunlight; keep ventilated,high,42.0,29.3,30.64,30.56,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P175,Green Chilli,Fresh Produce,Loose,1 kg,1,loose,6,cool_dry,away from sunlight; keep ventilated,high,90.0,60.85,63.81,64.23,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P176,Ginger,Fresh Produce,Loose,1 kg,1,loose,21,cool_dry,away from sunlight; keep ventilated,high,150.0,117.79,122.2,119.98,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P177,Garlic,Fresh Produce,Loose,1 kg,1,loose,45,cool_dry,away from sunlight; keep ventilated,high,220.0,156.52,160.93,165.13,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P178,Lemon,Fresh Produce,Loose,1 kg,1,loose,14,cool_dry,away from sunlight; keep ventilated,high,100.0,71.53,74.56,75.48,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P179,Cauliflower,Fresh Produce,Loose,1 kg,1,loose,6,cool_dry,away from sunlight; keep ventilated,high,50.0,35.69,37.32,37.47,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P180,Cabbage,Fresh Produce,Loose,1 kg,1,loose,10,cool_dry,away from sunlight; keep ventilated,high,35.0,27.88,29.7,29.31,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P181,Carrot,Fresh Produce,Loose,1 kg,1,loose,12,cool_dry,away from sunlight; keep ventilated,high,48.0,37.64,38.74,39.0,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P182,Capsicum,Fresh Produce,Loose,1 kg,1,loose,7,cool_dry,away from sunlight; keep ventilated,high,70.0,53.32,56.98,57.97,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P183,Cucumber,Fresh Produce,Loose,1 kg,1,loose,7,cool_dry,away from sunlight; keep ventilated,high,40.0,31.57,33.21,32.74,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P184,Spinach,Fresh Produce,Loose,1 bunch,1,loose,3,cold,away from sunlight; keep ventilated,high,15.0,9.83,10.48,10.65,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P185,Banana,Fresh Produce,Loose,1 dozen,1,loose,5,cool_dry,away from sunlight; keep ventilated,high,60.0,45.24,47.33,47.15,,small,2026-12-13 20:30:00,2026-12-13 20:30:00
+P186,Apple,Fresh Produce,Loose,1 kg,1,loose,25,cold,away from sunlight; keep ventilated,high,160.0,106.48,112.45,112.45,,dont_stock,2026-12-13 20:30:00,2026-12-13 20:30:00
+P187,Soft Touch Soap,Personal Care,Lux,100 g,0,packed,730,dry,away from heat,low,40.0,33.14,35.23,35.26,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P188,Total Soap,Personal Care,Lifebuoy,100 g,0,packed,730,dry,away from heat,low,36.0,29.92,31.47,31.53,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P189,Original Soap,Personal Care,Dettol,75 g,0,packed,730,dry,away from heat,low,42.0,33.73,35.47,35.81,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P190,Cream Beauty Bar,Personal Care,Dove,100 g,0,packed,730,dry,away from heat,low,80.0,66.54,68.25,70.11,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P191,Anti-Dandruff Shampoo,Personal Care,Head and Shoulders,180 ml,0,packed,730,dry,away from heat,low,190.0,159.89,164.13,164.67,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P192,Strong and Long Shampoo,Personal Care,Clinic Plus,340 ml,0,packed,730,dry,away from heat,low,230.0,199.17,206.31,207.56,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P193,Strong Teeth Toothpaste,Personal Care,Colgate,200 g,0,packed,730,dry,away from heat,low,120.0,102.39,106.94,108.73,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P194,Strong Teeth Toothpaste,Personal Care,Colgate,100 g,0,packed,730,dry,away from heat,low,62.0,54.4,57.23,57.57,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P195,Ever Fresh Toothpaste,Personal Care,Close Up,150 g,0,packed,730,dry,away from heat,low,95.0,74.54,76.81,76.69,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P196,Coconut Hair Oil,Personal Care,Parachute,200 ml,0,packed,730,dry,away from heat,low,98.0,84.12,86.51,85.52,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P197,Amla Hair Oil,Personal Care,Dabur,200 ml,0,packed,730,dry,away from heat,low,105.0,88.14,90.78,89.44,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P198,Dreamflower Talcum Powder,Personal Care,Pond's,100 g,0,packed,730,dry,away from heat,low,85.0,66.39,69.25,67.88,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P199,Fairness Cream,Personal Care,Glow and Lovely,50 g,0,packed,730,dry,away from heat,low,85.0,73.13,75.82,77.34,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P200,Ultra Clean Sanitary Pads XL,Personal Care,Whisper,15 pads,0,packed,730,dry,away from heat,low,190.0,157.23,167.61,164.97,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P201,Easy Wash Detergent Powder,Home Care,Surf Excel,1 kg,0,packed,730,dry,away from food items and heat,medium,135.0,119.69,127.59,126.43,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P202,Easy Wash Detergent Powder,Home Care,Surf Excel,500 g,0,packed,730,dry,away from food items and heat,medium,68.0,56.62,60.08,60.57,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P203,Active Detergent Powder,Home Care,Wheel,1 kg,0,packed,730,dry,away from food items and heat,medium,85.0,70.38,73.88,72.53,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P204,Plus Detergent Powder,Home Care,Tide,1 kg,0,packed,730,dry,away from food items and heat,medium,110.0,90.55,96.8,98.22,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P205,Advanced Detergent Bar,Home Care,Rin,250 g,0,packed,730,dry,away from food items and heat,medium,22.0,18.32,19.2,19.71,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P206,Dishwash Bar,Home Care,Vim,155 g,0,packed,730,dry,away from food items and heat,medium,10.0,8.23,8.77,9.02,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P207,Dishwash Liquid,Home Care,Vim,500 ml,0,packed,730,dry,away from food items and heat,medium,105.0,89.04,95.16,93.48,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P208,Toilet Cleaner,Home Care,Harpic,500 ml,0,packed,730,dry,away from food items and heat,medium,98.0,87.49,92.24,91.68,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P209,Floor Cleaner,Home Care,Lizol,975 ml,0,packed,730,dry,away from food items and heat,medium,215.0,193.37,203.58,199.95,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P210,Glass Cleaner,Home Care,Colin,500 ml,0,packed,730,dry,away from food items and heat,medium,110.0,90.86,93.42,94.82,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P211,Liquid Mosquito Refill,Home Care,Good Knight,45 ml,0,packed,730,dry,away from food items and heat,medium,80.0,68.5,71.9,72.32,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P212,Liquid Mosquito Refill,Home Care,All Out,45 ml,0,packed,730,dry,away from food items and heat,medium,85.0,72.83,76.27,74.95,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P213,Safety Matches Pack of 10,General Items,Homelite,10 boxes,0,packed,1095,dry,away from moisture and open flames,low,22.0,17.93,18.81,18.87,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P214,Agarbatti,General Items,Cycle Pure,20 sticks,0,packed,1095,dry,away from moisture and open flames,low,10.0,8.26,8.47,8.46,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P215,Camphor Tablets,General Items,Cycle Pure,10 tablets,0,packed,1095,dry,away from moisture and open flames,low,20.0,16.82,17.75,17.55,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P216,Candles Pack of 6,General Items,Shree Pooja,6 pcs,0,packed,1095,dry,away from moisture and open flames,low,30.0,24.79,26.03,26.17,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P217,Aluminium Foil,General Items,Wrap Fresh,9 m,0,packed,1095,dry,away from moisture and open flames,low,75.0,61.22,63.52,64.3,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P218,Garbage Bags Medium,General Items,Clean Home,30 pcs,0,packed,1095,dry,away from moisture and open flames,low,90.0,74.98,77.17,76.96,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P219,AA Batteries Pack of 4,General Items,Eveready,4 cells,0,packed,1095,dry,away from moisture and open flames,low,80.0,62.02,63.93,65.66,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00
+P220,Toothpicks,General Items,Shree Pooja,100 pcs,0,packed,1095,dry,away from moisture and open flames,low,10.0,7.64,8.1,8.27,,keep,2026-12-13 20:30:00,2026-12-13 20:30:00

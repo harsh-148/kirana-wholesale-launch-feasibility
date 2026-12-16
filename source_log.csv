@@ -1,0 +1,35 @@
+table,column,source_tag,source_note,link
+calendar,festival,online,Mahavir Jayanti on 2027-04-19.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Eid-ul-Zuha (Bakrid) on 2027-05-17.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Buddha Purnima on 2027-05-20.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Muharram on 2027-06-16.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Raksha Bandhan on 2027-08-17.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Janmashtami on 2027-08-25.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Ganesh Chaturthi on 2027-09-04.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Navratri begins on 2027-09-30.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Dussehra on 2027-10-09.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Karwa Chauth on 2027-10-18.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Naraka Chaturdashi on 2027-10-28.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Diwali on 2027-10-29.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Govardhan Puja on 2027-10-30.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Bhai Dooj on 2027-10-31.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Chhath Puja on 2027-11-04.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Guru Nanak Jayanti on 2027-11-14.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Christmas on 2027-12-25.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Lohri on 2028-01-13.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Makar Sankranti on 2028-01-14.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Maha Shivratri on 2028-02-23.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Eid-ul-Fitr on 2028-02-26.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,festival,online,Holi on 2028-03-10.,https://www.etvbharat.com/en/bharat/delhi-government-announces-2027-holiday-calendar-check-dates-of-holi-eid-diwali-and-other-festivals-enn26121202047
+calendar,"week_of_month, is_salary_window, is_weekend, season",judgment,Derived from date (Apr 2027 - Mar 2028).,
+products,gst_rate,field,Skipped (NULL) per owner decision: vegetable & small suppliers have no GST registration; pure net-price comparisons used.,
+products,"mrp, price, current_supplier_price, market_rate",judgment,Illustrative net prices; cheapest quote < all quotes < price <= current_supplier_price <= mrp.,
+product_supplier_prices,"quote, min_qty, valid_from, valid_to",judgment,All quotes strictly profitable (< price). Fresh produce has 52 weekly quotes across full year.,
+kiranas,"data_source, locality, supplier_gap, wants_*",field,5 surveyed (K001-K005) + 115 extended across Palam pockets; 0 contradictions between gap and wants.,
+kiranas,"reorder_cycle_days, payment_preference, credit_days_taken",field,"Pre-launch store profile: reorders when old stock sells (15-30d); credit_days_taken reflects requested customer credit terms, NOT live dues.",
+basket_templates,"qty_per_order, basket_source",judgment,Only stockable (keep/small) products; aligned with A018-A020 monthly potential.,
+warehouse_zones,"area_sqft, capacity_units, monthly_cost, applies_to_switch",benchmark,"2,000 sq ft totaling Rent (60k) + Delhi commercial electricity (28,458.27).",https://www.etvbharat.com/en/state/delhi-power-bills-set-to-rise-as-derc-approves-up-to-18-percent-ppac-hike-enn26061302677
+staff_plan,"monthly_salary, applies_to_switch",benchmark,Above Delhi Apr 2025 min-wage floors; driver tagged own_or_hybrid.,https://cleartax.in/s/minimum-wages-in-delhi
+cost_plan,"amount, applies_to_switch",judgment,Switch-tagged so third_party excludes own-vehicle capex/insurance; opening stock aligned to 21-day launch buffer (180k).,
+assumptions,"low, expected, high, source_tag",mixed,All planning assumptions with low<=expected<=high; payment shares A084-A087 sum to 100%.,
+scenario_runs,resilience_score,judgment,"63 pre-launch simulation runs across fresh-produce, delivery-mode, and payment-term switches, 9 shock chains, 30% drop, 11 fixes, and sensitivity flexes.",

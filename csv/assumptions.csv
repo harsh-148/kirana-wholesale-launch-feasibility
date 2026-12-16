@@ -1,0 +1,133 @@
+assumption_id,category,name,unit,low,expected,high,source_tag,source_note,switch_name,created_at,updated_at
+A001,base,Catchment radius,km,2.5,2.5,2.5,field,Owner field note.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A002,base,Catchment area,sq km,19.6,19.6,19.6,field,Pi * 2.5^2.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A003,base,Store distance range from the warehouse,km,0.3,1.4,2.5,field,Owner field note: 0.3 to 2.5 km.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A004,base,Warehouse area,sq ft,2000,2000,2000,field,Owner estimate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A005,base,Warehouse rent,INR per month,55000,60000,66000,field,"Owner estimate ~60,000.",,2026-12-13 20:30:00,2026-12-13 20:30:00
+A006,base,Reorder cycle,days,15,26,40,field,Survey: each store reorders when old stock sells.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A007,base,Credit days requested by kiranas,days,7,20,40,field,Survey: credit days preferred by credit kiranas (pre-launch).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A008,base,Kirana count in the catchment,stores,30,120,160,judgment,Low = 30+ seen; expected = 120 planned.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A009,demand,Week 1 demand index (days 1 to 7),index,0.95,1.0,1.08,field,Survey: normal first week is average.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A010,demand,Week 2 demand index,index,1.05,1.15,1.25,field,Survey: weeks 2 and 3 are strongest.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A011,demand,Week 3 demand index,index,1.03,1.12,1.22,field,Survey: weeks 2 and 3 are strongest.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A012,demand,Week 4 demand index,index,0.9,0.96,1.02,field,Survey: weeks 4 and 5 slightly lower.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A013,demand,Week 5 demand index,index,0.85,0.92,1.0,field,Survey: weeks 4 and 5 slightly lower.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A014,demand,First-weekend demand uplift,index,1.05,1.1,1.2,field,Survey: first weekend always rises.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A015,demand,Festival-week demand uplift,index,1.15,1.3,1.5,field,Survey: festival weeks spike.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A016,demand,Salary-day uplift in days 1 to 7 (to be tested),percent,-2,0,6,judgment,Not confirmed in field; kept near zero.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A017,demand,Orders per kirana per month,orders,0.75,1.15,2.0,judgment,Derived from 15 to 40 day reorder cycle (30 / cycle).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A018,demand,"Monthly purchase potential, small kirana (all suppliers)",INR,28000,40000,58000,judgment,Aligned with basket_templates (~14k/mo at 42% share across ~2.5 suppliers).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A019,demand,"Monthly purchase potential, medium kirana (all suppliers)",INR,72000,105000,145000,judgment,Aligned with basket_templates (~42k/mo at 42% share across ~2.5 suppliers).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A020,demand,"Monthly purchase potential, large kirana (all suppliers)",INR,155000,225000,310000,judgment,Aligned with basket_templates (~90k/mo at 42% share across ~2.5 suppliers).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A021,demand,Kirana density in catchment,stores per sq km,1.5,6.1,9.0,judgment,Low = 30+ seen / 19.6 sq km; expected = 120 / 19.6 sq km.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A022,recovery,Priority delivery: cost per use,INR,60,95,150,judgment,Extra trip or reshuffle cost.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A023,recovery,Priority delivery: retention effect,percentage points,8,15,22,judgment,Retention uplift after 2 bad orders.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A024,recovery,Discount on next order: discount size,percent,3,5,8,judgment,Policy choice.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A025,recovery,Discount on next order: retention effect,percentage points,6,12,18,judgment,Retention uplift after 2 bad orders.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A026,recovery,Free item: cost per use,INR,40,80,130,judgment,Low-cost item given free.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A027,recovery,Free item: retention effect,percentage points,5,10,16,judgment,Retention uplift after 2 bad orders.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A028,recovery,Bad orders in a row that trigger recovery,count,2,2,2,field,Recovery trigger definition: two bad orders in a row.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A029,recovery,Quiet kirana: multiple of usual reorder cycle,times,2,2,2,field,Agreed definition: no order within 2x usual cycle.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A030,acquisition,Acquisition cost per kirana: field visit,INR,500,900,1500,judgment,Salesperson time and travel.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A031,acquisition,Acquisition cost per kirana: referral,INR,250,500,900,judgment,Referral reward.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A032,acquisition,Acquisition cost per kirana: trial-order offer,INR,600,1100,1800,judgment,First-order discount and delivery.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A033,acquisition,Acquisition cost per kirana: phone and WhatsApp outreach,INR,300,700,1200,judgment,Staff time and offers.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A034,acquisition,12-month kirana retention rate,percent,60,75,88,judgment,Pre-launch planning rate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A035,acquisition,"Churn after two bad orders in a row, no recovery",percent,12,22,35,judgment,Survey: late delivery often makes kiranas switch.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A036,acquisition,Kiranas who commit to a trial order when asked,percent,15,25,40,judgment,Replace with real trial commitments.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A037,acquisition,Months to win half of target kiranas,months,4,6,8,judgment,Matches ramp_plan (60 active by M6).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A038,holding,"Holding cost rate per month (storage, handling, money tied up)",percent of stock value,1.0,1.8,2.8,judgment,Monthly inventory carry rate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A039,holding,Cost of capital,percent per year,10,12,16,judgment,Owner funding or loan rate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A040,holding,Handling cost per unit packed,INR,0.6,1.1,1.8,judgment,Packing and loading effort.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A041,holding,Days of stock held: dry goods,days,10,16,25,judgment,Linked to reorder cycle and supplier lead time.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A042,holding,Days of stock held: cool-dry goods,days,6,9,14,judgment,Shorter because of shelf life.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A043,holding,Days of stock held: cold-chain goods,days,3,5,8,judgment,Cold room is small.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A044,holding,Days of stock held: fresh produce,days,1,2,3,judgment,Short shelf life.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A045,holding,Demand variation (weekly coefficient of variation),ratio,0.15,0.25,0.4,judgment,Used for safety stock.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A046,holding,Target service level,percent,90,95,98,judgment,Share of order lines filled.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A047,holding,Safety stock,days of sales,2,4,7,judgment,Follows demand variation and lead time.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A048,holding,Opening stock,days of expected sales,15,21,30,judgment,"Aligned with C011 launch buffer (INR 180,000).",,2026-12-13 20:30:00,2026-12-13 20:30:00
+A049,spoilage,Spoilage: fresh produce,percent of purchased,4,7,13,judgment,Pre-launch estimate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A050,spoilage,Spoilage: dairy and cold chain,percent of purchased,1,2.0,4.5,judgment,Pre-launch estimate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A051,spoilage,Spoilage: bread and bakery,percent of purchased,2.5,5,9,judgment,Pre-launch estimate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A052,spoilage,Expiry loss: packaged dry goods,percent of purchased,0.2,0.5,1.0,judgment,Pre-launch estimate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A053,spoilage,Slow-stock share of inventory value,percent,5,9,16,judgment,Pre-launch estimate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A054,spoilage,Days without a sale before stock counts as slow,days,30,45,60,judgment,Definition.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A055,spoilage,Clearance discount on slow stock,percent,10,20,35,judgment,Policy choice.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A056,spoilage,Credit received when stock goes back to a supplier,percent of value,60,80,100,judgment,Depends on supplier accepts_returns.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A057,cancellation,Cancellation rate: stockout,percent of orders,1.5,3.0,6.0,judgment,Survey: current suppliers out 40-60% of the time.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A058,cancellation,Cancellation rate: late delivery,percent of orders,1.0,2.5,5.0,judgment,Survey: late delivery often causes cancellation.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A059,cancellation,Cancellation rate: price,percent of orders,0.5,1.2,2.5,judgment,Judgment.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A060,cancellation,Cancellation rate: customer change,percent of orders,0.8,1.5,3.0,judgment,Judgment.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A061,cancellation,Reorder drop after a late delivery,percent,8,15,25,judgment,Survey: late delivery makes kiranas buy elsewhere.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A062,cancellation,Products out of stock at current supplier,percent of time,40,50,60,field,Survey field pattern.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A063,cancellation,Preferred delivery window start,minute of day,690,690,690,field,Survey: 11:30 am (minute 690).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A064,cancellation,Preferred delivery window end,minute of day,900,900,900,field,Survey: 3:00 pm (minute 900).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A065,cancellation,Late delivery: minutes after the slot,minutes,15,30,45,judgment,Definition of late delivery.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A066,damage,Damaged items rate,percent of units delivered,0.3,0.8,1.8,judgment,Pre-launch estimate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A067,damage,Wrong-item rate,percent of units delivered,0.2,0.4,1.0,judgment,Pre-launch estimate.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A068,damage,Share of damage loss borne by us,percent,30,45,60,judgment,Damaged goods largely go back to suppliers.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A069,damage,Share of damage loss recovered from supplier,percent,40,55,70,judgment,Depends on supplier return terms.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A070,damage,Share of wrong-item cost borne by us,percent,70,85,100,judgment,Picking error.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A071,near_expiry,Near-expiry returns we accept,percent of requests,20,40,60,judgment,Policy choice.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A072,near_expiry,Window before expiry in which returns are accepted,days,15,30,45,judgment,Policy choice.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A073,near_expiry,Share of near-expiry loss borne by us,percent,40,60,80,judgment,Policy choice.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A074,payment,Bad-debt rate: cash on delivery,percent of sales,0.05,0.2,0.5,judgment,Projected credit/payment risk.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A075,payment,Bad-debt rate: advance payment,percent of sales,0.0,0.05,0.15,judgment,Projected credit/payment risk.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A076,payment,Bad-debt rate: 15-day credit,percent of sales,0.6,1.5,3.0,judgment,Projected credit/payment risk (S1_Q08 / S3_Q04).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A077,payment,Bad-debt rate: 30-day credit,percent of sales,1.5,3.5,6.5,judgment,Projected credit/payment risk (S1_Q08 / S3_Q04).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A078,payment,Credit limit: small kirana,INR,8000,15000,25000,judgment,Planned credit limit by shop size.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A079,payment,Credit limit: medium kirana,INR,25000,45000,70000,judgment,Planned credit limit by shop size.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A080,payment,Credit limit: large kirana,INR,70000,120000,180000,judgment,Planned credit limit by shop size.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A081,payment,Expected days to clear dues under 15-day terms (pre-launch),days,17,22,32,judgment,Projected ageing benchmark (no live dues yet).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A082,payment,Expected days to clear dues under 30-day terms (pre-launch),days,32,42,60,judgment,Projected ageing benchmark (no live dues yet).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A083,payment,Expected share of credit dues over 30 days overdue (pre-launch),percent,4,8,16,judgment,Projected ageing risk benchmark.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A084,payment,Share of kiranas choosing cash on delivery,percent,30,40,50,judgment,Aligned with kiranas.csv (~40% cash; sums to 100%).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A085,payment,Share of kiranas choosing advance or UPI payment,percent,5,10,15,judgment,Aligned with kiranas.csv (~10% UPI; sums to 100%).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A086,payment,Share of kiranas choosing 15-day credit,percent,20,30,35,judgment,Aligned with kiranas.csv (sums to 100%).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A087,payment,Share of kiranas choosing 30-day credit,percent,15,20,30,judgment,Aligned with kiranas.csv (sums to 100%).,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A088,payment,Price premium kiranas accept for longer credit,percent,0,1.0,2.0,judgment,Credit pricing sensitivity.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A089,people,Orders packed per packer per day,orders,20,30,42,judgment,Packing productivity.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A090,people,Deliveries per driver per day,deliveries,8,12,16,judgment,Route productivity.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A091,people,"Extra employer cost on salaries (PF, ESI, bonus)",percent,12,17,22,judgment,Verify with accountant.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A092,people,Orders per delivery trip,orders,4,7,10,judgment,Used in delivery cost per order & trip math.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A093,people,Expected next minimum wage revision,percent,0,3,6,judgment,Delhi Apr/Oct revision.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A094,delivery,"Average km per delivery stop, cluster A",km,1.4,2.0,3.0,judgment,Round trip.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A095,delivery,"Average km per delivery stop, cluster B",km,2.8,3.6,4.8,judgment,Round trip.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A096,delivery,"Average km per delivery stop, cluster C",km,4.2,5.4,7.0,judgment,Round trip.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A097,tax,"Income-tax rate on profit, partnership firm or LLP",percent,20,30,30,judgment,Confirm business form with accountant.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A098,tax,Health and education cess on income tax,percent,4,4,4,judgment,Statutory cess.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A099,tax,GST pricing rule (0 = skipped per owner rule for small/veg suppliers),flag,0,0,0,field,Owner rule: skip GST rules; pure price-to-price comparisons.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A100,pricing,Bulk discount tier 1: order value from,INR,10000,10000,10000,judgment,Policy tier 1.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A101,pricing,Bulk discount tier 1: discount,percent,0.5,0.8,1.2,judgment,Modest tier 1 bulk discount.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A102,pricing,Bulk discount tier 2: order value from,INR,25000,25000,25000,judgment,Policy tier 2.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A103,pricing,Bulk discount tier 2: discount,percent,0.8,1.5,2.0,judgment,Modest tier 2 bulk discount.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A104,pricing,Bulk discount tier 3: order value from,INR,50000,50000,50000,judgment,Policy tier 3.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A105,pricing,Bulk discount tier 3: discount,percent,1.2,2.0,2.8,judgment,Modest tier 3 bulk discount.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A106,pricing,Monthly-commitment discount we offer,percent,0.5,0.8,1.5,judgment,Loyalty commitment discount.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A107,go_criteria,Go criterion 1: break-even orders per day / catchment orders per day max,ratio,1,1,1,field,Agreed terms.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A108,go_criteria,Go criterion 2: starting money earned back within,months,24,24,24,field,Agreed terms.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A109,go_criteria,Go criterion 3: months of 12 with rent and salaries paid in full,months,12,12,12,field,Agreed terms.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A110,go_criteria,Go criterion 4: resilience score at least,score out of 100,60,60,60,field,Agreed terms.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A111,shock,Worst case: sales below plan,percent,30,30,30,field,Shock simulation worst-case drop.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A112,shock,Worst case: duration,months,3,3,3,field,Shock simulation worst-case duration.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A113,switch,"Switch: fresh produce (0 packaged only, 1 include fresh)",flag,0,1,1,judgment,Assortment fresh_produce switch.,fresh_produce,2026-12-13 20:30:00,2026-12-13 20:30:00
+A114,switch,"Switch: delivery mode (1 own, 2 third party, 3 hybrid)",code,1,2,3,judgment,Logistics delivery_mode switch.,delivery_mode,2026-12-13 20:30:00,2026-12-13 20:30:00
+A115,switch,"Switch: payment terms (1 COD, 2 advance, 3 credit 15 day, 4 credit 30 day)",code,1,3,4,judgment,Working-capital payment_terms switch.,payment_terms,2026-12-13 20:30:00,2026-12-13 20:30:00
+A116,benchmark,"Delhi commercial energy charge, load above 3 kVA",INR per kVAh,8.5,8.5,8.5,benchmark,Delhi commercial tariff. https://www.etvbharat.com/en/state/delhi-power-bills-set-to-rise-as-derc-approves-up-to-18-percent-ppac-hike-enn26061302677,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A117,benchmark,Delhi commercial fixed charge,INR per kVA per month,250,250,250,benchmark,Delhi commercial fixed charge. https://www.etvbharat.com/en/state/delhi-power-bills-set-to-rise-as-derc-approves-up-to-18-percent-ppac-hike-enn26061302677,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A118,benchmark,PPAC surcharge approved for BRPL (June 2026),percent,10,17.94,17.94,benchmark,DERC BRPL PPAC. https://www.etvbharat.com/en/state/delhi-power-bills-set-to-rise-as-derc-approves-up-to-18-percent-ppac-hike-enn26061302677,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A119,benchmark,Sanctioned electrical load for the warehouse,kVA,15,20,30,judgment,"Sized for lighting, cold room and 2 ACs.",,2026-12-13 20:30:00,2026-12-13 20:30:00
+A120,benchmark,"Delhi minimum wage, unskilled",INR per month,18456,18456,18456,benchmark,Apr 2025 Delhi notification. https://cleartax.in/s/minimum-wages-in-delhi,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A121,benchmark,"Delhi minimum wage, semi-skilled",INR per month,20371,20371,20371,benchmark,Apr 2025 Delhi notification. https://cleartax.in/s/minimum-wages-in-delhi,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A122,benchmark,"Delhi minimum wage, skilled",INR per month,22411,22411,22411,benchmark,Apr 2025 Delhi notification. https://cleartax.in/s/minimum-wages-in-delhi,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A123,benchmark,"Delhi minimum wage, clerical graduate and above",INR per month,24356,24356,24356,benchmark,Apr 2025 Delhi notification. https://cleartax.in/s/minimum-wages-in-delhi,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A124,benchmark,Rent per sq ft per month,INR,27.5,30,33,field,"Owner estimate 60,000 for 2,000 sq ft.",,2026-12-13 20:30:00,2026-12-13 20:30:00
+A125,cost_plan,"Monthly fixed warehouse opex (excl rent, electricity, cold AMC, vehicle ins)",INR per month,18000,22800,30000,judgment,"Software, accountant, stock ins, internet, security, pest.",,2026-12-13 20:30:00,2026-12-13 20:30:00
+A126,cost_plan,Monthly variable opex (excl electricity),INR per month,22000,30500,42000,judgment,"Packaging, maintenance, onboarding offers, marketing.",,2026-12-13 20:30:00,2026-12-13 20:30:00
+A127,cost_plan,"One-time capex (racking, humidity, licences, cold room)",INR,500000,625000,800000,judgment,Startup equipment and licensing excl deposit & opening stock.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A128,cost_plan,Monthly salary bill range (lean opening staff),INR per month,78000,101000,145000,judgment,Ranges across ramp months and delivery switch.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A129,delivery,Own e-loader monthly fixed vehicle cost,INR per month,12000,14500,18000,judgment,EMI/lease + upkeep for 500 kg e-loader.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A130,delivery,Third-party per-order delivery fee,INR per order,75,105,145,judgment,"Range across e-loader (85), tempo (125), mini truck (160).",,2026-12-13 20:30:00,2026-12-13 20:30:00
+A131,pricing,Target wholesale gross margin (blended net price vs best quote),percent,12.0,14.5,17.5,judgment,Aligned with products & quotes tables.,,2026-12-13 20:30:00,2026-12-13 20:30:00
+A132,cost_plan,Working capital cash buffer at launch (above capex and opening stock),INR,400000,550000,750000,judgment,"Day-1 cash reserve to cover early-month rent, salaries and credit gap.",,2026-12-13 20:30:00,2026-12-13 20:30:00

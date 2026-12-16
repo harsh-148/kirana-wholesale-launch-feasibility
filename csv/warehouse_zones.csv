@@ -1,0 +1,5 @@
+zone_id,storage_type,capacity_units,area_sqft,monthly_cost,applies_to_switch,created_at,updated_at
+Z01,dry,3600,1300,44856.47,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+Z02,cool_dry,900,360,18216.19,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+Z03,cold,420,200,15823.16,cold_storage,2026-12-13 20:30:00,2026-12-13 20:30:00
+Z04,humidity_controlled,300,140,9562.45,all,2026-12-13 20:30:00,2026-12-13 20:30:00

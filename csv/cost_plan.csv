@@ -1,0 +1,23 @@
+cost_id,cost_item,cost_type,amount,fixed_or_variable,start_month,applies_to_switch,created_at,updated_at
+C001,Rent,monthly,60000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C002,Security deposit (3 months of rent),one_time,180000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C003,Electricity fixed demand charge (20 kVA),monthly,5000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C004,Electricity energy and PPAC charge,monthly,23458.27,variable,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C005,Racking and shelving,one_time,180000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C006,Cold-storage equipment (walk-in cold room),one_time,350000.0,fixed,2027-04-01,cold_storage,2026-12-13 20:30:00,2026-12-13 20:30:00
+C007,Humidity control and dehumidifiers,one_time,65000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C008,"Own vehicles, down payment and registration",one_time,160000.0,fixed,2027-04-01,own_or_hybrid,2026-12-13 20:30:00,2026-12-13 20:30:00
+C009,"FSSAI, trade licence and fire NOC",one_time,30000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C010,Opening stock (21-day launch buffer),one_time,180000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C011,Packaging materials,monthly,6500.0,variable,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C012,Software and billing,monthly,3000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C013,Accountant retainer,monthly,5000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C014,Stock insurance,monthly,3000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C015,Vehicle insurance,monthly,2500.0,fixed,2027-04-01,own_or_hybrid,2026-12-13 20:30:00,2026-12-13 20:30:00
+C016,Internet and phone,monthly,1800.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C017,Maintenance and repairs,monthly,4000.0,variable,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C018,Onboarding offers for new kiranas,monthly,12000.0,variable,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C019,Marketing and field visits,monthly,8000.0,variable,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C020,Security and CCTV service,monthly,6000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C021,Pest control,monthly,2000.0,fixed,2027-04-01,all,2026-12-13 20:30:00,2026-12-13 20:30:00
+C022,Cold-chain monitoring and AMC,monthly,2500.0,fixed,2027-04-01,cold_storage,2026-12-13 20:30:00,2026-12-13 20:30:00

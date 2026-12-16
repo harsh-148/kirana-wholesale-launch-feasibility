@@ -1,0 +1,18 @@
+shock_id,family,name,size_low,size_expected,size_high,duration_months,hits,created_at,updated_at
+SH01,natural,Heavy rain and waterlogging,10.0,25.0,50.0,1,delivery_cost,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH02,natural,"Heatwave (spoilage, staff and cold-room strain)",2.0,4.0,8.0,1,sales_pct,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH03,natural,Winter pollution rules on goods vehicles (GRAP stages),5.0,15.0,35.0,3,delivery_cost,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH04,delivery,Traffic congestion,5.0,12.0,25.0,2,delivery_cost,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH05,delivery,Vehicle breakdown,3.0,8.0,20.0,1,delivery_cost,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH06,delivery,Driver absence,4.0,10.0,22.0,1,delivery_cost,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH07,delivery,Late deliveries (consequence),1.0,3.0,7.0,2,sales_pct,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH08,delivery,Order cancellations (consequence),2.0,4.0,9.0,2,sales_pct,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH09,price,"Staple price rise (wheat, rice, oil)",3.0,7.0,14.0,3,purchase_price,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH10,price,Fuel price rise,4.0,9.0,18.0,3,delivery_cost,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH11,price,Fresh produce price spike,10.0,25.0,50.0,1,purchase_price,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH12,credit,Late payments by kiranas,7.0,15.0,30.0,2,collection_delay_days,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH13,credit,A large kirana defaults,0.5,1.5,3.5,3,bad_debt_pct,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH14,credit,Slower collections (consequence),10.0,20.0,40.0,3,collection_delay_days,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH15,delivery,Sales drop (consequence),5.0,10.0,18.0,2,sales_pct,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH16,delivery,Stockout of fast sellers (consequence),2.0,5.0,10.0,1,sales_pct,2026-12-13 20:30:00,2026-12-13 20:30:00
+SH17,price,"Market sales drop, 30 percent below plan (worst case)",30.0,30.0,30.0,3,sales_pct,2026-12-13 20:30:00,2026-12-13 20:30:00

@@ -1,0 +1,9 @@
+option_id,mode,vehicle_type,fixed_cost_month,cost_per_km,per_order_fee,capacity_kg,needs_driver,created_at,updated_at
+DL001,own,Electric three-wheeler loader (500 kg),14500.0,1.6,0.0,500,1,2026-12-13 20:30:00,2026-12-13 20:30:00
+DL002,own,CNG mini truck (900 kg),23000.0,5.8,0.0,900,1,2026-12-13 20:30:00,2026-12-13 20:30:00
+DL003,own,Pickup truck (1200 kg),29500.0,7.2,0.0,1200,1,2026-12-13 20:30:00,2026-12-13 20:30:00
+DL004,third_party,"Third-party tempo trip, per order",0.0,0.0,125.0,750,0,2026-12-13 20:30:00,2026-12-13 20:30:00
+DL005,third_party,"Third-party e-loader trip, per order",0.0,0.0,85.0,400,0,2026-12-13 20:30:00,2026-12-13 20:30:00
+DL006,third_party,"Third-party mini truck trip, per order",0.0,0.0,160.0,1000,0,2026-12-13 20:30:00,2026-12-13 20:30:00
+DL007,hybrid,Own e-loader plus third-party overflow,14500.0,1.6,95.0,900,1,2026-12-13 20:30:00,2026-12-13 20:30:00
+DL008,hybrid,Own CNG mini truck plus third-party peak overflow,23000.0,5.8,110.0,1500,1,2026-12-13 20:30:00,2026-12-13 20:30:00
